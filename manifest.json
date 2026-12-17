@@ -1,0 +1,27 @@
+{
+  "name": "シュッチョウ｜出張の予定・旅費・報告書の下書き",
+  "short_name": "シュッチョウ",
+  "description": "出張：日付（複数日も）・出発/帰着の時刻・用務先・用務（研修会・会議・引率など）・根拠（通知文の番号）・同行者。交通：区間（手段・出発→到着・片道運賃・往復）を足していく、よく使う経路を登録。旅費：交通費の合計＋日当（半日/1日、金額はせっ",
+  "id": "/shucchou/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0369a1",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
